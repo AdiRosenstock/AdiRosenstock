@@ -5,8 +5,9 @@
 
 
 🎓 Computer Science, Data Science & Economics @ **Northwestern University**  
+🚀 Incoming Software Engineer @ **Bloomberg**  
 💻 Former Data Engineer Intern @ **Bloomberg** (Company Financials - Consumer Team)  
-🚀 Software Engineering • Data Engineering • Data Science • AI/ML • Finance  
+😶‍🌫️ Software Engineering • Data Engineering • Data Science • AI/ML • Finance  
 🏆 **3rd in Latin America** • **1st in Central America & the Caribbean** — IMC Prosperity 3  
 🇨🇷 Costa Rican • ⚽ Former Professional Soccer Player • 🏀 NBA Fan  
 🇺🇸 English • 🇪🇸 Español • 🇮🇱 עברית  
